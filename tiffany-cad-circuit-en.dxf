@@ -489,7 +489,7 @@ $SKPOLY
   9
 $TDCREATE
  40
-2461401.696585648
+2461402.419016204
   9
 $TDUCREATE
  40
@@ -497,7 +497,7 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2461401.696585648
+2461402.419016204
   9
 $TDUUPDATE
  40
@@ -549,7 +549,7 @@ $SPLINESEGS
   9
 $HANDSEED
   5
-1B1
+1B6
   9
 $SURFTAB1
  70
@@ -929,11 +929,11 @@ $PSTYLEMODE
   9
 $FINGERPRINTGUID
   2
-{0AE7E2F5-B969-4AE0-9B11-D031AD4D315C}
+{05C0C048-C96D-40C0-A082-1F27ACA120B0}
   9
 $VERSIONGUID
   2
-{7EA05FEE-9C1A-47D6-A655-AAD5ACF689D2}
+{987388AD-0C8E-49B1-991B-180D99A39CDD}
   9
 $EXTNAMES
 290
@@ -1323,9 +1323,9 @@ ISM
   0
 CLASS
   1
-LAYOUT
+ACDBPLACEHOLDER
   2
-AcDbLayout
+AcDbPlaceHolder
   3
 ObjectDBX Classes
  90
@@ -1339,9 +1339,9 @@ ObjectDBX Classes
   0
 CLASS
   1
-ACDBPLACEHOLDER
+LAYOUT
   2
-AcDbPlaceHolder
+AcDbLayout
   3
 ObjectDBX Classes
  90
@@ -1373,7 +1373,7 @@ AcDbSymbolTable
   0
 VPORT
   5
-1AD
+1B2
 330
 8
 100
@@ -2817,7 +2817,7 @@ ACAD
   0
 APPID
   5
-1AE
+1B3
 330
 3
 100
@@ -2831,7 +2831,7 @@ HATCHBACKGROUNDCOLOR
   0
 APPID
   5
-1AF
+1B4
 330
 3
 100
@@ -4259,7 +4259,7 @@ AcDbText
  40
 31.531104
   1
-Circle, bed
+Loft, bed
   7
 TR
  72
@@ -4375,7 +4375,7 @@ AcDbText
  40
 34.939872
   1
-5 Bedside, 2 keys
+5 Upstairs desk, 2 keys
   7
 TR
  72
@@ -4411,7 +4411,7 @@ AcDbText
  40
 31.531104
   1
-Bed, circle
+Bed, loft
   7
 TR
  72
@@ -5703,7 +5703,7 @@ AcDbText
  40
 31.531104
   1
-1 × 60W
+1 × 100W
   7
 TR
  72
@@ -5831,7 +5831,7 @@ AcDbText
  40
 31.531104
   1
-2700K, 4.5 m
+2700K, 4.9 m
   7
 TR
  72
@@ -5867,7 +5867,7 @@ AcDbText
  40
 29.826719999999998
   1
-Circle
+Loft
   7
 TR
  72
@@ -6019,7 +6019,7 @@ AcDbText
  40
 31.531104
   1
-1 × 100W
+1 × 36W
   7
 TR
  72
@@ -6111,7 +6111,7 @@ AcDbText
  40
 34.939872
   1
-Circle and loft edge strips
+Loft edge and open grid strips
   7
 TR
  72
@@ -6147,7 +6147,7 @@ AcDbText
  40
 31.531104
   1
-3500K, 5.1 m
+3500K, 2.8 m
   7
 TR
  72
@@ -7095,7 +7095,7 @@ AcDbText
  40
 31.531104
   1
-4000K, 7.6 m
+4000K, 7.3 m
   7
 TR
  72
@@ -7503,7 +7503,7 @@ AcDbText
  40
 34.939872
   1
-Desk, circle and bed keys here only send commands
+The desk, loft and bed keys at the door only send a command
   7
 TR
  72
@@ -7539,7 +7539,7 @@ AcDbText
  40
 31.531104
   1
-Mi Home then switches the desk, circle and bed lights
+Mi Home then switches the desk, loft and bed lights
   7
 TR
  72
@@ -9227,7 +9227,7 @@ AcDbText
  40
 37.992239999999995
   1
-A Bedside
+A Upstairs desk
   7
 TR
  72
@@ -10995,7 +10995,7 @@ AcDbText
  40
 37.992239999999995
   1
-A Bedside
+A Upstairs desk
   7
 TR
  72
@@ -13513,19 +13513,19 @@ AcDbPolyline
  10
 17024.259872
  20
-2700.0
+2920.0
  10
 19304.259872
  20
-2700.0
+2920.0
  10
 19304.259872
  20
-300.0
+520.0
  10
 17024.259872
  20
-300.0
+520.0
   0
 LWPOLYLINE
   5
@@ -13545,19 +13545,19 @@ AcDbPolyline
  10
 17249.259872
  20
-2620.0
+2840.0
  10
 19249.259872
  20
-2620.0
+2840.0
  10
 19249.259872
  20
-1110.0
+1330.0
  10
 17249.259872
  20
-1110.0
+1330.0
   0
 TEXT
   5
@@ -13573,7 +13573,7 @@ AcDbText
  10
 18224.259872
  20
-1859.6
+2079.6
  30
 0.0
  40
@@ -13587,7 +13587,7 @@ TR
  11
 18224.259872
  21
-1859.6
+2079.6
  31
 0.0
 100
@@ -13603,7 +13603,7 @@ LWPOLYLINE
 100
 AcDbEntity
   8
-OAK
+CABINET
 100
 AcDbPolyline
  90
@@ -13613,19 +13613,19 @@ AcDbPolyline
  10
 17024.259872
  20
-2700.0
+2920.0
  10
 19259.259872
  20
-2700.0
+2920.0
  10
 19259.259872
  20
-2655.0
+2875.0
  10
 17024.259872
  20
-2655.0
+2875.0
   0
 LWPOLYLINE
   5
@@ -13635,7 +13635,7 @@ LWPOLYLINE
 100
 AcDbEntity
   8
-OAK
+CABINET
 100
 AcDbPolyline
  90
@@ -13645,19 +13645,19 @@ AcDbPolyline
  10
 19259.259872
  20
-2700.0
+2920.0
  10
 19304.259872
  20
-2700.0
+2920.0
  10
 19304.259872
  20
-375.0
+170.0
  10
 19259.259872
  20
-375.0
+170.0
   0
 LWPOLYLINE
   5
@@ -13677,21 +13677,21 @@ AcDbPolyline
  10
 17524.259872
  20
-725.0
+770.0
  10
 19259.259872
  20
-725.0
+770.0
  10
 19259.259872
  20
-375.0
+170.0
  10
 17524.259872
  20
-375.0
+170.0
   0
-TEXT
+LWPOLYLINE
   5
 1A2
 330
@@ -13699,33 +13699,21 @@ TEXT
 100
 AcDbEntity
   8
-TEXT
+CABINET
 100
-AcDbText
- 10
-18324.259872
- 20
-549.6
- 30
-0.0
- 40
-79.2
-  1
-Long cabinet
-  7
-TR
- 72
-1
- 11
-18324.259872
- 21
-549.6
- 31
-0.0
-100
-AcDbText
- 73
+AcDbPolyline
+ 90
 2
+ 70
+0
+ 10
+17524.259872
+ 20
+520.0
+ 10
+19259.259872
+ 20
+520.0
   0
 LWPOLYLINE
   5
@@ -13735,31 +13723,23 @@ LWPOLYLINE
 100
 AcDbEntity
   8
-WALL
+CABINET
 100
 AcDbPolyline
  90
-4
+2
  70
-1
+0
  10
-17524.259872
+18119.259872
  20
-375.0
+770.0
  10
-19304.259872
+18119.259872
  20
-375.0
- 10
-19304.259872
- 20
-300.0
- 10
-17524.259872
- 20
-300.0
+370.0
   0
-TEXT
+LWPOLYLINE
   5
 1A4
 330
@@ -13767,35 +13747,23 @@ TEXT
 100
 AcDbEntity
   8
-TEXT
+CABINET
 100
-AcDbText
- 10
-18414.259872
- 20
-179.6
- 30
-0.0
- 40
-79.2
-  1
-Circle
-  7
-TR
- 72
-1
- 11
-18414.259872
- 21
-179.6
- 31
-0.0
-100
-AcDbText
- 73
+AcDbPolyline
+ 90
 2
+ 70
+0
+ 10
+18664.259872
+ 20
+770.0
+ 10
+18664.259872
+ 20
+370.0
   0
-TEXT
+LWPOLYLINE
   5
 1A5
 330
@@ -13803,35 +13771,23 @@ TEXT
 100
 AcDbEntity
   8
-TEXT
+CABINET
 100
-AcDbText
- 10
-17274.259872
- 20
-179.6
- 30
-0.0
- 40
-79.2
-  1
-Opening
-  7
-TR
- 72
-1
- 11
-17274.259872
- 21
-179.6
- 31
-0.0
-100
-AcDbText
- 73
+AcDbPolyline
+ 90
 2
+ 70
+0
+ 10
+17524.259872
+ 20
+370.0
+ 10
+18994.259872
+ 20
+370.0
   0
-CIRCLE
+TEXT
   5
 1A6
 330
@@ -13839,17 +13795,33 @@ CIRCLE
 100
 AcDbEntity
   8
-OUTLET-SWITCH
+TEXT
 100
-AcDbCircle
+AcDbText
  10
-19144.259872
+17824.259872
  20
-1000.0
+649.6
  30
 0.0
  40
-90.0
+79.2
+  1
+Grid
+  7
+TR
+ 72
+1
+ 11
+17824.259872
+ 21
+649.6
+ 31
+0.0
+100
+AcDbText
+ 73
+2
   0
 TEXT
   5
@@ -13859,27 +13831,27 @@ TEXT
 100
 AcDbEntity
   8
-OUTLET-SWITCH
+TEXT
 100
 AcDbText
  10
-19144.259872
+18394.259872
  20
-999.6
+649.6
  30
 0.0
  40
 79.2
   1
-5
+Chair
   7
 TR
  72
 1
  11
-19144.259872
+18394.259872
  21
-999.6
+649.6
  31
 0.0
 100
@@ -13887,7 +13859,7 @@ AcDbText
  73
 2
   0
-CIRCLE
+TEXT
   5
 1A8
 330
@@ -13895,17 +13867,33 @@ CIRCLE
 100
 AcDbEntity
   8
-OUTLET-SWITCH
+TEXT
 100
-AcDbCircle
+AcDbText
  10
-19144.259872
+18954.259872
  20
-790.0
+649.6
  30
 0.0
  40
-90.0
+79.2
+  1
+Low cabinet
+  7
+TR
+ 72
+1
+ 11
+18954.259872
+ 21
+649.6
+ 31
+0.0
+100
+AcDbText
+ 73
+2
   0
 TEXT
   5
@@ -13915,27 +13903,27 @@ TEXT
 100
 AcDbEntity
   8
-OUTLET-SWITCH
+TEXT
 100
 AcDbText
  10
-19144.259872
+17984.259872
  20
-789.6
+269.6
  30
 0.0
  40
 79.2
   1
-A
+Upstairs desk
   7
 TR
  72
 1
  11
-19144.259872
+17984.259872
  21
-789.6
+269.6
  31
 0.0
 100
@@ -13955,21 +13943,135 @@ TEXT
 100
 AcDbText
  10
-16984.259872
+17274.259872
  20
-3170.0
+399.6
  30
 0.0
  40
-130.0
+79.2
   1
-Tiffany Room  Loft plan
+Opening
   7
 TR
+ 72
+1
  11
-16984.259872
+17274.259872
  21
-3170.0
+399.6
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+CIRCLE
+  5
+1AB
+330
+17
+100
+AcDbEntity
+  8
+OUTLET-SWITCH
+100
+AcDbCircle
+ 10
+18924.259872
+ 20
+270.0
+ 30
+0.0
+ 40
+90.0
+  0
+TEXT
+  5
+1AC
+330
+17
+100
+AcDbEntity
+  8
+OUTLET-SWITCH
+100
+AcDbText
+ 10
+18924.259872
+ 20
+269.6
+ 30
+0.0
+ 40
+79.2
+  1
+5
+  7
+TR
+ 72
+1
+ 11
+18924.259872
+ 21
+269.6
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+CIRCLE
+  5
+1AD
+330
+17
+100
+AcDbEntity
+  8
+OUTLET-SWITCH
+100
+AcDbCircle
+ 10
+18684.259872
+ 20
+270.0
+ 30
+0.0
+ 40
+90.0
+  0
+TEXT
+  5
+1AE
+330
+17
+100
+AcDbEntity
+  8
+OUTLET-SWITCH
+100
+AcDbText
+ 10
+18684.259872
+ 20
+269.6
+ 30
+0.0
+ 40
+79.2
+  1
+A
+  7
+TR
+ 72
+1
+ 11
+18684.259872
+ 21
+269.6
  31
 0.0
 100
@@ -13979,7 +14081,7 @@ AcDbText
   0
 TEXT
   5
-1AB
+1AF
 330
 17
 100
@@ -13991,7 +14093,41 @@ AcDbText
  10
 16984.259872
  20
-2970.0
+3390.0
+ 30
+0.0
+ 40
+130.0
+  1
+Tiffany Room  Loft plan
+  7
+TR
+ 11
+16984.259872
+ 21
+3390.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+1B0
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+16984.259872
+ 20
+3190.0
  30
 0.0
  40
@@ -14003,7 +14139,7 @@ TR
  11
 16984.259872
  21
-2970.0
+3190.0
  31
 0.0
 100
@@ -14013,7 +14149,7 @@ AcDbText
   0
 LWPOLYLINE
   5
-1AC
+1B1
 330
 17
 100
@@ -14037,11 +14173,11 @@ AcDbPolyline
  10
 20184.259872
  20
-3320.0
+3540.0
  10
 16884.259872
  20
-3320.0
+3540.0
   0
 ENDSEC
   0
@@ -15033,7 +15169,7 @@ CREATED_BY_EZDXF
   3
 WRITTEN_BY_EZDXF
 350
-1B0
+1B5
   0
 DICTIONARYVAR
   5
@@ -15045,11 +15181,11 @@ DictionaryVariables
 280
 0
   1
-1.4.4 @ 2026-12-26T08:43:05.602365+00:00
+1.4.4 @ 2026-12-27T02:03:23.213455+00:00
   0
 DICTIONARYVAR
   5
-1B0
+1B5
 330
 2D
 100
@@ -15057,7 +15193,7 @@ DictionaryVariables
 280
 0
   1
-1.4.4 @ 2026-12-26T08:43:05.711245+00:00
+1.4.4 @ 2026-12-27T02:03:23.293179+00:00
   0
 ENDSEC
   0
